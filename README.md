@@ -1,215 +1,66 @@
-<div align="center">
+# Hi, I'm Hatem Elnemr
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B5DE5,50:F15BB5,100:00F5D4&height=240&section=header&text=HATEM%20ELNEMR&fontSize=60&fontColor=ffffff&fontAlignY=38&stroke=ffffff&strokeWidth=1&animation=twinkling&desc=%3C%20Frontend%20Developer%20%2F%3E&descAlignY=60&descSize=22" alt="header" />
+**Junior front-end developer** at Serv5, based in Mansoura, Egypt.
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=00F5D4&center=true&vCenter=true&width=700&height=50&lines=%24+whoami+%E2%86%92+Hatem+Elnemr;%24+npm+run+build+%E2%86%92+pixel-perfect+interfaces;%24+git+commit+-m+%22one+more+feature%22;%24+sudo+make-coffee+%E2%98%95;%24+status+%E2%86%92+open+to+work+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+I build fast, accessible React interfaces: data-heavy dashboards, e-commerce flows, and bilingual (Arabic/English, RTL) apps. I care about the unglamorous parts that make an app feel solid: URL-driven state, server-state caching, loading and error paths, and tests.
 
-<br/>
+Outside the editor, I'm a Mansoura University Faculty of Science student studying chemistry and criminal evidence. Different field, same habit: check the evidence before you trust the result.
 
-![Profile Views](https://komarev.com/ghpvc/?username=HatemElnemr&label=PLAYER%20VIEWS&color=9B5DE5&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/HatemElnemr?style=for-the-badge&logo=github&color=F15BB5&labelColor=0d1117)
-![Stars](https://img.shields.io/github/stars/HatemElnemr?style=for-the-badge&logo=github&color=00F5D4&labelColor=0d1117)
+## Tech stack
 
-</div>
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+![i18next](https://img.shields.io/badge/i18n_%2F_RTL-26A69A?style=flat-square&logo=i18next&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9B18?style=flat-square&logo=vitest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-<br/>
+I also work with Vue 3 (Vite, TypeScript, Tailwind) and Supabase, and use AI coding tools every day (Copilot, Antigravity, Claude, Gemini) to move faster, then review everything I ship.
 
-## 🖥️ `~/about-me`
+## Featured projects
 
-```bash
-hatem@portfolio:~$ whoami
-Hatem Elnemr — Frontend Developer 🇪🇬
+**[Saleszawy (سيلزاوي)](https://saleszawy.com)** (team work at Serv5, private repos)
+A sales operating system for companies: CRM, WhatsApp integration, automation, an AI assistant, smart quotes and deal rooms, and sales-team performance reporting, built for the Arabic market. I work on the front end across the product: the live app's Vue 3 + Inertia + Laravel front end (dashboards and charts, rich-text editing, real-time updates over Pusher) and the new CMS-driven marketing site in Next.js 16, React 19 and TypeScript, with Tailwind v4, Radix UI, TanStack Query and Vitest.
 
-hatem@portfolio:~$ cat mission.txt
-I turn ideas into fast, clean, responsive interfaces
-that people actually enjoy using.
+**Discover Islam** (team project, private repos)
+Front end for a platform that introduces Islam, question by question: bilingual educational articles and a Quran reader, a new-Muslim learning path, a sheikh directory with live chat and video meetings, caravans and Islamic-center directories, plus separate daee, volunteer and admin portals. React 18, TypeScript, Redux Toolkit, TanStack Query, i18next RTL, real-time chat over Laravel Echo/Pusher, Playwright e2e and Vitest.
 
-hatem@portfolio:~$ echo $CURRENTLY_BUILDING
-Web apps powered by Supabase (database + edge functions)
+**[MatchIn](https://github.com/Ahmedlmansy/MatchIn)** (team project)
+AI-assisted career-matching platform for candidates and admins: job discovery and applications, CV upload, career roadmaps, and an AI mentor chat. I worked on the front end with React 19, Redux Toolkit, TanStack Query, Axios, Zod and full Arabic/English RTL support.
 
-hatem@portfolio:~$ echo $CURRENTLY_LEARNING
-React · TypeScript · Tailwind CSS
+**[Requests Management Dashboard](https://github.com/HatemElnemr/requests-management-dashboard)** ([live demo](https://requests-management-dashboard.vercel.app/))
+Paginated, filterable, deep-linkable operations dashboard with URL-driven state, TanStack Query caching and unsaved-change protection. React 19, TypeScript, Tailwind v4, Vitest.
 
-hatem@portfolio:~$ status
-🟢 Online · open to collaborations, freelance & new opportunities
-```
+**[Operations Dashboard](https://github.com/HatemElnemr/operations-dashboard)**
+Manages 5,000 generated records with search, filtering, sorting and pagination. The mock API simulates latency and random failures, so loading and error states are real code paths, covered by automated tests. React 19, TypeScript, TanStack Query, Vitest.
 
-<br/>
+**[Harbor storefront](https://github.com/HatemElnemr/products-ecommerce)**
+Filter-first e-commerce storefront where search, category, sort and page all live in the URL. React 19, TanStack Query, Tailwind v4, Vitest.
 
-## 🎮 `Player Stats`
+**[AI Fraud Analysis](https://github.com/HatemElnemr/ai-fraud-analysis)**
+Front end for a document and forensic analysis workflow: fingerprint, signature, stamp and document upload and analysis pages, with auth and Supabase. React 19, Zod, Motion, Tailwind v4. This one sits where my two backgrounds meet.
 
-<div align="center">
+Earlier projects: **[Full-Ecommerce](https://github.com/HatemElnemr/Full-Ecommerce)** ([live demo](https://full-ecommerce-beta.vercel.app)), an animated storefront with Framer Motion, loading skeletons and Swiper carousels; **[Space Tourism](https://github.com/HatemElnemr/space-tourism)**, a multi-page React site; and **[Weather App](https://github.com/HatemElnemr/weather-app)**, built on API fetching and async JavaScript.
 
-```text
-╔══════════════════════════════════════════════════╗
-║  👤 PLAYER   : Hatem Elnemr                      ║
-║  ⚔️  CLASS    : Frontend Developer                ║
-║  🌍 REGION   : Egypt                             ║
-║  ❤️  POWER-UP : Coffee ☕  +50 focus               ║
-╠══════════════════════════════════════════════════╣
-║  HTML        ████████████████░░░░   LVL 8        ║
-║  CSS         ███████████████░░░░░   LVL 7        ║
-║  JavaScript  ██████████████░░░░░░   LVL 7        ║
-║  Supabase    ███████████░░░░░░░░░   LVL 5        ║
-║  React       ███████░░░░░░░░░░░░░   LVL 3  ⏳    ║
-║  TypeScript  █████░░░░░░░░░░░░░░░   LVL 2  ⏳    ║
-╚══════════════════════════════════════════════════╝
-```
+## GitHub stats
 
-</div>
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=HatemElnemr&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&title_color=3178C6&icon_color=3178C6&text_color=6e7781" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HatemElnemr&layout=compact&theme=transparent&hide_border=true&title_color=3178C6&text_color=6e7781" alt="Top languages" />
+</p>
 
-<br/>
+## Open to work
 
-## 🧰 `Inventory`
+Looking for a junior front-end role, remote or in Egypt. The best way to reach me is through GitHub.
 
-<div align="center">
+## Get in touch
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-**🔒 Unlocking soon:**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-</div>
-
-<br/>
-
-## 🗺️ `Quest Log`
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌦️ Quest: Weather App</h3>
-      <p><b>Objective:</b> show live weather for any city in a clean, responsive UI.</p>
-      <p><b>Loot:</b> API fetching · async JS · responsive CSS</p>
-      <p><img src="https://img.shields.io/badge/STATUS-COMPLETED-00F5D4?style=flat-square&labelColor=0d1117" /> <a href="https://github.com/HatemElnemr/weather-app">⚔️ Enter</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📦 Quest: Product Management System</h3>
-      <p><b>Objective:</b> build a full CRUD app to add, update, search, and delete products.</p>
-      <p><b>Loot:</b> DOM mastery · data handling · localStorage</p>
-      <p><img src="https://img.shields.io/badge/STATUS-COMPLETED-00F5D4?style=flat-square&labelColor=0d1117" /> <a href="https://github.com/HatemElnemr/product-management-system">⚔️ Enter</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛒 Quest: E-commerce</h3>
-      <p><b>Objective:</b> craft a responsive storefront with a smooth shopping layout.</p>
-      <p><b>Loot:</b> layout systems · UI structure · responsive design</p>
-      <p><img src="https://img.shields.io/badge/STATUS-COMPLETED-00F5D4?style=flat-square&labelColor=0d1117" /> <a href="https://github.com/HatemElnemr/E-commerce">⚔️ Enter</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏷️ Quest: Brand Page</h3>
-      <p><b>Objective:</b> design a modern brand landing page with polished sections.</p>
-      <p><b>Loot:</b> visual hierarchy · interactions · attention to detail</p>
-      <p><img src="https://img.shields.io/badge/STATUS-COMPLETED-00F5D4?style=flat-square&labelColor=0d1117" /> <a href="https://github.com/HatemElnemr/brand-page">⚔️ Enter</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>✉️ Quest: Contact Us Page</h3>
-      <p><b>Objective:</b> create a styled contact form with client-side validation.</p>
-      <p><b>Loot:</b> form handling · validation · UX polish</p>
-      <p><img src="https://img.shields.io/badge/STATUS-COMPLETED-00F5D4?style=flat-square&labelColor=0d1117" /> <a href="https://github.com/HatemElnemr/contact-us-page">⚔️ Enter</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔗 Quest: Social Links Profile</h3>
-      <p><b>Objective:</b> a mobile-friendly card that gathers all my links in one place.</p>
-      <p><b>Loot:</b> flexbox · component styling · pixel-perfect finishing</p>
-      <p><img src="https://img.shields.io/badge/STATUS-COMPLETED-00F5D4?style=flat-square&labelColor=0d1117" /> <a href="https://github.com/HatemElnemr/Social-Links-Profile">⚔️ Enter</a></p>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-
-**⏳ Next quest loading...** &nbsp;![progress](https://img.shields.io/badge/NEW_PROJECT-IN_PROGRESS-F15BB5?style=flat-square&labelColor=0d1117)
-
-</div>
-
-<br/>
-
-## 🐍 `Contribution Snake`
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HatemElnemr/HatemElnemr/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HatemElnemr/HatemElnemr/output/github-snake.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/HatemElnemr/HatemElnemr/output/github-snake-dark.svg" />
-</picture>
-
-</div>
-
-<br/>
-
-## 📊 `Game Stats`
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=HatemElnemr&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HatemElnemr&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=HatemElnemr&theme=radical&hide_border=true" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HatemElnemr&bg_color=0d1117&color=F15BB5&line=9B5DE5&point=00F5D4&area=true&hide_border=true" alt="Activity Graph" />
-
-<br/><br/>
-
-**🏆 Achievements**
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=HatemElnemr&theme=radical&no-frame=true&no-bg=true&margin-w=8&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
-<br/>
-
-## 💬 `Random Dev Wisdom`
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Quote" />
-
-<br/>
-
-<img src="https://readme-jokes.vercel.app/api?theme=radical&hideBorder" alt="Dev Joke" />
-
-</div>
-
-<br/>
-
-## 📫 `Press START to Connect`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HatemElnemr)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hatem-elnemr)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hatemhassanmohammed@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/+201022288678)
-
-<br/>
-
-```text
- ┌──────────────────────────────────────────┐
- │   🎮  GAME NOT OVER — INSERT COIN  🪙   │
- └──────────────────────────────────────────┘
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,50:F15BB5,100:9B5DE5&height=130&section=footer" alt="footer" />
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hatem-elnemr)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hatemhassanmohammed@gmail.com)
